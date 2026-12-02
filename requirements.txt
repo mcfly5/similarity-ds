@@ -1,0 +1,9 @@
+# In-house packages (`configuration`, `src.utils.metrics`) come from the base image.
+fastapi>=0.110
+uvicorn[standard]
+pydantic>=2
+qdrant-client>=1.10
+fastembed
+openai
+httpx
+loguru
